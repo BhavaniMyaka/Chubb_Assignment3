@@ -1,4 +1,4 @@
->>Delta Lake Assignment – Overview (Short Description)
+
 
 This project demonstrates how to build a Delta Lake–based data pipeline for an e-commerce company (ShopEZ) using Databricks. The pipeline ingests daily order data, applies transformations, stores the data in Delta format with partitioning, and showcases important Delta Lake features.
 
