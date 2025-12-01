@@ -29,8 +29,7 @@ Deleted orders below a certain amount.
 Optimization (Bonus)
 Used OPTIMIZE and optional ZORDER to compact small files and improve read performance.
 
-Small Files Problem (Bonus)
-Explained how too many partitions create small files and how OPTIMIZE resolves this issue.
+
 
 🎯 Outcome
 
